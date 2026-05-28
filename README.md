@@ -21,7 +21,7 @@ Slicers, Bar Chart, Pie Chart
 5. Interactive slicer allows region-level filtering across all visuals
 
 ## Dashboard Preview
-Screenshot 2026-05-27 201554.png
+![Dashboard](Screenshot%202026-05-27%20201554.png)
 
 
 ## Conclusion
